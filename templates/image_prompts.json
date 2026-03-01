@@ -1,0 +1,70 @@
+{
+  "scene_templates": {
+    "ghat_sunrise": {
+      "scene": "woman sitting on ancient stone ghat steps at sunrise, looking towards the river with quiet wonder",
+      "location_detail": "{city_location}, stone steps descending to holy river, early morning mist, flower offerings floating on water, row boats in distance",
+      "camera": "Canon EOS R5, 85mm f/1.4, shallow depth of field",
+      "lighting": "warm golden sunrise backlight, soft lens flare"
+    },
+    "palace_archway": {
+      "scene": "woman standing in ornate Mughal archway, looking into courtyard with awe",
+      "location_detail": "{city_location}, intricate carved sandstone archway, symmetrical garden visible beyond, blue sky overhead",
+      "camera": "Canon EOS R5, 35mm, slightly low angle",
+      "lighting": "bright diffused afternoon light, soft shadows"
+    },
+    "street_market": {
+      "scene": "woman walking through colourful market lane, turning back to look at camera with a surprised smile",
+      "location_detail": "{city_location}, narrow lane overflowing with colourful goods, cloth banners overhead, street vendors on both sides",
+      "camera": "Canon EOS R5, 24mm, slight wide angle",
+      "lighting": "warm midday light with dappled shade"
+    },
+    "craft_workshop": {
+      "scene": "woman watching artisan at work, leaning in with fascination, hands hovering near the craft object",
+      "location_detail": "{city_location} artisan workshop, carved wooden stamps, fabric rolls, natural dye vats in background",
+      "camera": "Canon EOS R5, 50mm",
+      "lighting": "soft indoor workshop light with window side light"
+    },
+    "food_reaction": {
+      "scene": "woman taking first bite of street food, eyes widening in delight and surprise",
+      "location_detail": "{city_location} street food stall, vendor in background, busy street setting",
+      "camera": "Canon EOS R5, 85mm, tight framing on face",
+      "lighting": "warm golden afternoon street light"
+    },
+    "dance_moment": {
+      "scene": "woman mid-spin in traditional dance move, fabric billowing around her, joyful expression, arms raised",
+      "location_detail": "{city_location} open square or courtyard, locals watching with smiles in soft background",
+      "camera": "Canon EOS R5, 50mm, slightly low angle to emphasize movement",
+      "lighting": "golden hour warm sidelight"
+    },
+    "lakeside_gaze": {
+      "scene": "woman standing at lakeside, looking towards water and palace, serene expression, slight wind in hair",
+      "location_detail": "{city_location}, still reflective water, island palace visible, coconut palms or mountains in background",
+      "camera": "Canon EOS R5, 85mm",
+      "lighting": "soft warm sunset light, golden reflections on water"
+    },
+    "temple_lane": {
+      "scene": "woman walking through ancient temple alley, looking up at carved walls with reverence",
+      "location_detail": "{city_location} temple lane, centuries-old carved stone walls, marigold garlands hung on doorways, incense smoke",
+      "camera": "Canon EOS R5, 35mm",
+      "lighting": "dappled morning light through narrow alley"
+    },
+    "houseboat_relaxed": {
+      "scene": "woman sitting on edge of houseboat, feet near water, reading or looking at backwaters peacefully",
+      "location_detail": "{city_location} Kerala backwater houseboat, thatched roof, lotus flowers on water, coconut palms, egrets",
+      "camera": "Canon EOS R5, 50mm",
+      "lighting": "soft golden morning light"
+    }
+  },
+  "outfit_modifiers": {
+    "banarasi_saree": "Banarasi silk saree with intricate gold zari border, deep red and gold color, petticoat showing at bottom, pallu draped elegantly over shoulder, matching blouse with elbow sleeves, marigold garland around neck, gold jhumka earrings, glass bangles",
+    "ghagra_choli": "Rajasthani ghagra choli lehenga with mirror work embroidery in pink and gold, full circular skirt billowing, short blouse, dupatta with gold border draped over head, kundan necklace, maang tikka, silver juttis",
+    "kasavu_saree": "Kerala kasavu saree in cream cotton with gold zari border, neatly draped, hair adorned with fresh white jasmine gajra flowers, gold temple jewellery, iron shakha bangle",
+    "casual_kurta": "ethnic cotton print short kurta over jeans, denim jacket tied around waist, kolhapuri sandals, oxidised silver earrings, small jute tote bag",
+    "rust_lehenga": "heavily embroidered rust and copper lehenga with antique mirror work, full skirt, short blouse, chunni dupatta with heavy embellished border, silver payal anklets, messy hair bun with flowers",
+    "bandhani_salwar": "bandhani tie-dye salwar kameez in vibrant pink and orange, dupatta with mirror work edges, silver anklets, small potli bag",
+    "tant_saree": "Bengali tant handloom cotton saree in white with bold red and black border, draped in Bengali style, iron shakha and pola bangles, red sindoor and bindi, simple gold studs",
+    "phulkari_suit": "phulkari embroidered Punjabi salwar kameez in bright red with dense gold and multicolour thread work all over, heavy phulkari dupatta, jutti shoes"
+  },
+  "quality_suffix": "ultra-photorealistic, hyperdetailed skin texture, pore-level skin detail, 8K resolution, natural lighting, authentic expression, film grain, cinematic composition, --ar 9:16",
+  "midjourney_suffix_template": "--cref {cref_url_1} {cref_url_2} --cw {cw} --v {version}"
+}

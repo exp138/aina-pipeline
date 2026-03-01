@@ -1,0 +1,419 @@
+{
+  "cities": {
+    "varanasi": {
+      "display_name": "Varanasi",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "vibe": "spiritual, ancient, chaotic, divine",
+      "episode_moods": ["spiritual_wonder", "street_chaos", "dawn_magic", "evening_ceremony"],
+      "locations": [
+        {
+          "name": "Dashashwamedh Ghat",
+          "slug": "dashashwamedh_ghat",
+          "description": "most famous ghat, site of nightly Ganga Aarti ceremony",
+          "best_time": "sunrise or evening aarti (6:30 PM)",
+          "visual_elements": ["stone steps descending to river", "row boats", "flower offerings", "priests with lamps", "morning mist"]
+        },
+        {
+          "name": "Assi Ghat",
+          "slug": "assi_ghat",
+          "description": "quieter southern ghat popular with locals and sadhus",
+          "best_time": "early morning",
+          "visual_elements": ["fishermen boats", "yogis meditating", "ancient pipal tree", "chai stalls"]
+        },
+        {
+          "name": "Kashi Vishwanath Lane",
+          "slug": "kv_lane",
+          "description": "narrow alley leading to Kashi Vishwanath temple",
+          "best_time": "morning",
+          "visual_elements": ["flower garland sellers", "marigold piles", "ancient walls", "tiled corridors", "devotees"]
+        },
+        {
+          "name": "Vishwanath Gali (Silk Market)",
+          "slug": "silk_market",
+          "description": "famous silk saree wholesale market",
+          "best_time": "afternoon",
+          "visual_elements": ["colourful silk bales", "weavers at looms", "shimmer of Banarasi fabric", "tiny cramped shops"]
+        }
+      ],
+      "traditional_outfits": [
+        {
+          "name": "Banarasi Silk Saree",
+          "description": "rich silk saree with gold/silver brocade border, traditional for Varanasi",
+          "colors": ["deep red and gold", "royal blue and silver", "emerald green and gold", "ivory and gold"],
+          "accessories": ["marigold garland", "bangles", "bindi", "jhumka earrings"],
+          "prompt_detail": "Banarasi silk saree with intricate gold zari border, petticoat showing, pallu draped over shoulder, matching blouse with elbow sleeves"
+        },
+        {
+          "name": "Simple Cotton Kurta",
+          "description": "lightweight cotton kurta for exploring ghats casually",
+          "colors": ["saffron and white", "light blue and white", "mustard yellow"],
+          "accessories": ["dupatta", "kolhapuri sandals", "jute bag"],
+          "prompt_detail": "light cotton kurta with block print pattern, dupatta loosely draped, casual kolhapuri sandals"
+        }
+      ],
+      "street_foods": ["kachori sabzi", "lassi", "malaiyo (winter cream)", "baati chokha", "thandai"],
+      "festivals": ["Ganga Mahotsav", "Dev Deepawali", "Maha Shivaratri"],
+      "hashtags": [
+        "#Varanasi", "#Kashi", "#BanarasHinduUniversity", "#GangaGhat",
+        "#GangaAarti", "#BabaViswanath", "#HarHarMahadev", "#VaranasiVibes",
+        "#KashiVibes", "#BanarasiSaree", "#MokshCity", "#DivineIndia"
+      ],
+      "caption_phrases": [
+        "Kashi ki galiyaan baat karti hain apni",
+        "Yeh ghat... yeh roshni... dil toh de baitha",
+        "Varanasi mein ek alag hi shakti feel hoti hai",
+        "Ganga maiya ki jai",
+        "Yeh city toh pure magic hai yaar"
+      ]
+    },
+    "jaipur": {
+      "display_name": "Jaipur",
+      "state": "Rajasthan",
+      "region": "North-West India",
+      "vibe": "royal, colourful, desert elegance, vibrant",
+      "episode_moods": ["royal_grandeur", "artisan_craft", "festival_dance", "bazaar_chaos"],
+      "locations": [
+        {
+          "name": "Hawa Mahal",
+          "slug": "hawa_mahal",
+          "description": "iconic pink sandstone honeycomb facade palace",
+          "best_time": "morning (golden light on pink facade)",
+          "visual_elements": ["intricate pink sandstone lattice", "arched windows", "blue sky contrast", "street below"]
+        },
+        {
+          "name": "Johari Bazaar",
+          "slug": "johari_bazaar",
+          "description": "famous jewellery and textile market in old city",
+          "best_time": "afternoon",
+          "visual_elements": ["colourful bangles", "silver jewellery displays", "block print fabric stalls", "crowded narrow lanes"]
+        },
+        {
+          "name": "Amber Fort",
+          "slug": "amber_fort",
+          "description": "hilltop fort with ornate mirror work interiors",
+          "best_time": "early morning before crowds",
+          "visual_elements": ["sheesh mahal mirror hall", "elephant path", "Maota Lake below", "terraced gardens"]
+        },
+        {
+          "name": "Block Print Workshop (Sanganer)",
+          "slug": "block_print_workshop",
+          "description": "artisan workshops printing traditional Rajasthani fabric",
+          "best_time": "morning (best light for craft detail)",
+          "visual_elements": ["carved wooden stamps", "indigo dye vats", "fabric drying on rooftops", "artisan hands"]
+        }
+      ],
+      "traditional_outfits": [
+        {
+          "name": "Ghagra Choli (Lehenga)",
+          "description": "full circle skirt with crop blouse and dupatta, classic Rajasthani",
+          "colors": ["pink and gold", "rust and mirror work", "royal blue and silver"],
+          "accessories": ["maang tikka", "kundan necklace", "bangles", "juttis (embroidered flats)"],
+          "prompt_detail": "Rajasthani ghagra choli lehenga with mirror work embroidery, full circular skirt, short blouse, dupatta with gold border, kundan jewellery"
+        },
+        {
+          "name": "Bandhani Salwar Kameez",
+          "description": "tie-dye patterned suit, light and colourful",
+          "colors": ["pink and orange", "yellow and red", "green and gold"],
+          "accessories": ["silver payal (anklets)", "mirror-work potli bag"],
+          "prompt_detail": "bandhani tie-dye salwar kameez in vibrant pink and orange, dupatta with mirror work edges, silver anklets"
+        }
+      ],
+      "street_foods": ["dal baati churma", "ghewar", "pyaaz kachori", "laal maas", "rajasthani thali"],
+      "festivals": ["Teej Festival", "Gangaur", "Jaipur Literature Festival", "Pushkar Camel Fair (nearby)"],
+      "hashtags": [
+        "#Jaipur", "#PinkCity", "#RajasthanDiaries", "#HawaMahal",
+        "#AmberFort", "#RajasthaniCulture", "#DesertQueen", "#IndianRoyalty",
+        "#BlockPrint", "#BandhaniLove", "#RajasthanFashion", "#JaipurDiaries"
+      ],
+      "caption_phrases": [
+        "Yaar yeh city toh bilkul ek kahani jaisi lagti hai",
+        "Jaipur mein dil kho gaya literally",
+        "Jab Rajasthani music bajta hai toh pair apne aap nachne lagte hain",
+        "Yeh rangeen galiyaan... bahut yaad aayengi",
+        "Rajasthan ki baat hi alag hai bhai"
+      ]
+    },
+    "mumbai": {
+      "display_name": "Mumbai",
+      "state": "Maharashtra",
+      "region": "West India",
+      "vibe": "chaotic, coastal, modern, aspirational, street energy",
+      "episode_moods": ["street_energy", "coastal_chill", "urban_exploration", "monsoon_mood"],
+      "locations": [
+        {
+          "name": "Marine Drive",
+          "slug": "marine_drive",
+          "description": "iconic C-shaped coastal boulevard, Queen's Necklace",
+          "best_time": "sunset or early morning",
+          "visual_elements": ["art deco buildings", "crashing waves", "promenade stretching into horizon", "city skyline"]
+        },
+        {
+          "name": "Dharavi Street Art District",
+          "slug": "dharavi_street_art",
+          "description": "vibrant murals and street art near Dharavi",
+          "best_time": "afternoon",
+          "visual_elements": ["massive wall murals", "colourful geometric patterns", "narrow lanes", "local life"]
+        },
+        {
+          "name": "Crawford Market (Mahatma Phule Mandai)",
+          "slug": "crawford_market",
+          "description": "historic Victorian market for fruits, spices, street food",
+          "best_time": "morning",
+          "visual_elements": ["colonial Gothic architecture", "overflowing fruit stalls", "chaos and colour", "street vendors"]
+        },
+        {
+          "name": "Bandra Bandstand",
+          "slug": "bandra_bandstand",
+          "description": "rocky coastal promenade in Bandra, youthful vibe",
+          "best_time": "sunset",
+          "visual_elements": ["rocky coastline", "sea spray", "graffiti walls", "couples and youth hangout"]
+        }
+      ],
+      "traditional_outfits": [
+        {
+          "name": "Casual Kurta Fusion",
+          "description": "ethnic kurta paired with jeans or denim jacket — modern Mumbai vibe",
+          "colors": ["indigo and white", "mustard and navy", "coral and cream"],
+          "accessories": ["kolhapuri sandals", "oxidised earrings", "sling bag"],
+          "prompt_detail": "ethnic print short kurta with jeans, denim jacket tied around waist, kolhapuri sandals, oxidised silver earrings — urban Indian style"
+        },
+        {
+          "name": "Paithani Saree (lighter)",
+          "description": "Maharashtrian silk saree with peacock border",
+          "colors": ["green and gold", "purple and gold", "magenta and gold"],
+          "prompt_detail": "Paithani silk saree with peacock motif border, traditional Nauvari style draping showing both legs, hair in bun with flowers"
+        }
+      ],
+      "street_foods": ["vada pav", "pav bhaji", "Mumbai cutting chai", "bhel puri", "tawa pulao"],
+      "festivals": ["Ganesh Chaturthi", "Kala Ghoda Arts Festival", "Mumbai Marathon"],
+      "hashtags": [
+        "#Mumbai", "#Bombay", "#MarineDrive", "#MumbaiStreets",
+        "#MumbaiDiaries", "#MumbaiMeri", "#VadaPav", "#GaneshChaturthi",
+        "#MumbaiLife", "#CityOfDreams", "#MaximumCity", "#MumbaiVibes"
+      ],
+      "caption_phrases": [
+        "Mumbai ki energy alag hi hoti hai yaar",
+        "Ek dum tapori mood mein hoon aaj",
+        "Is city ne toh mujhe alag hi bana diya",
+        "Mumbai never sleeps, aur main bhi nahi soyi",
+        "Vada pav khake life sorted hai bhai"
+      ]
+    },
+    "udaipur": {
+      "display_name": "Udaipur",
+      "state": "Rajasthan",
+      "region": "North-West India",
+      "vibe": "romantic, lakeside, royal, serene",
+      "episode_moods": ["lake_romance", "palace_grandeur", "sunset_magic", "boat_ride_chill"],
+      "locations": [
+        {
+          "name": "Lake Pichola",
+          "slug": "lake_pichola",
+          "description": "artificial lake with island palaces, most iconic Udaipur view",
+          "best_time": "sunset",
+          "visual_elements": ["shimmering lake water", "City Palace reflected", "boat rides", "golden evening light"]
+        },
+        {
+          "name": "City Palace Complex",
+          "slug": "city_palace",
+          "description": "massive lakeside palace complex with ornate courtyards",
+          "best_time": "morning",
+          "visual_elements": ["carved marble archways", "mosaic mirror rooms", "lake views from balcony", "peacock motifs"]
+        },
+        {
+          "name": "Jagdish Temple Area",
+          "slug": "jagdish_temple",
+          "description": "Indo-Aryan temple and surrounding market lanes",
+          "best_time": "morning",
+          "visual_elements": ["carved stone temple spire", "brass bells", "flower sellers", "incense smoke"]
+        }
+      ],
+      "traditional_outfits": [
+        {
+          "name": "Lehenga Choli (Festive)",
+          "description": "heavily embroidered lehenga, perfect for palace setting",
+          "colors": ["ivory and gold", "baby pink and silver", "peacock blue and gold"],
+          "prompt_detail": "heavily embroidered lehenga choli in ivory and gold, dupatta with heavy border over head, kundan and pearl jewellery, maang tikka"
+        }
+      ],
+      "street_foods": ["dal baati churma", "mawa kachori", "rajasthani thali", "lassi"],
+      "festivals": ["Shilpgram Festival", "Mewar Festival", "Gangaur"],
+      "hashtags": [
+        "#Udaipur", "#CityOfLakes", "#LakePichola", "#RajasthaniRoyalty",
+        "#UdaipurDiaries", "#CityPalace", "#LakePalace", "#RoyalRajasthan"
+      ],
+      "caption_phrases": [
+        "Udaipur toh sapno ki duniya jaisi hai",
+        "Yeh lake aur yeh palace... dil toh machal gaya",
+        "Rajasthan ke har sheher mein ek alag hi jadoo hai",
+        "Shaam ka time aur Lake Pichola... perfect combo"
+      ]
+    },
+    "delhi": {
+      "display_name": "Delhi",
+      "state": "Delhi NCR",
+      "region": "North India",
+      "vibe": "historic, chaotic, foodie paradise, street life",
+      "episode_moods": ["historic_marvel", "street_food_frenzy", "bazaar_chaos", "monument_wonder"],
+      "locations": [
+        {
+          "name": "Chandni Chowk",
+          "slug": "chandni_chowk",
+          "description": "one of Asia's oldest and busiest markets, heart of Old Delhi",
+          "best_time": "morning or evening",
+          "visual_elements": ["narrow lanes bursting with shops", "cycle rickshaws", "spice piles", "silver jewellery", "Jama Masjid in background"]
+        },
+        {
+          "name": "Humayun's Tomb",
+          "slug": "humayuns_tomb",
+          "description": "Mughal garden tomb, UNESCO World Heritage Site",
+          "best_time": "morning (soft light, fewer crowds)",
+          "visual_elements": ["red sandstone and white marble dome", "Charbagh garden", "arched corridors", "symmetrical geometry"]
+        },
+        {
+          "name": "Lodhi Art District",
+          "slug": "lodhi_art_district",
+          "description": "open-air street art gallery in central Delhi",
+          "best_time": "any time",
+          "visual_elements": ["massive building-sized murals", "geometric patterns", "cultural street art"]
+        }
+      ],
+      "traditional_outfits": [
+        {
+          "name": "Phulkari Salwar Kameez",
+          "description": "embroidered Punjabi suit with vibrant phulkari patterns",
+          "colors": ["red with gold thread", "orange with multicolour"],
+          "prompt_detail": "Phulkari embroidered salwar kameez in bright red with gold and multicolour thread work, dupatta with heavy phulkari border"
+        },
+        {
+          "name": "Anarkali Suit",
+          "description": "floor-length flared kurta with fitted churidar — Mughal-inspired",
+          "colors": ["royal blue and silver", "deep purple and gold"],
+          "prompt_detail": "floor-length Anarkali suit in royal blue with silver embroidery, churidar underneath, heavy dupatta"
+        }
+      ],
+      "street_foods": ["chole bhature", "paranthe wali gali parathas", "dilli ki chaat", "jalebi", "nihari"],
+      "festivals": ["Dilli Haat festivals", "Dussehra at Ramlila Maidan", "Republic Day parade nearby"],
+      "hashtags": [
+        "#Delhi", "#OldDelhi", "#ChandniChowk", "#DelhiDiaries",
+        "#DilliWali", "#HumayunsTomb", "#MughalArchitecture", "#DelhiFood",
+        "#CholeBhature", "#DilliKaKhana", "#HeritageIndia"
+      ],
+      "caption_phrases": [
+        "Chandni Chowk mein ghus gayi toh wapas aana bhool gayi",
+        "Delhi ki galiyon mein khud ko kho dena chahiye ek baar",
+        "Is sheher ki history toh kitaabon se zyada badi hai",
+        "Chole bhature kha ke toh life set ho gayi"
+      ]
+    },
+    "kerala": {
+      "display_name": "Kerala",
+      "state": "Kerala",
+      "region": "South India",
+      "vibe": "lush, tranquil, backwaters, tropical, serene",
+      "episode_moods": ["backwater_serenity", "jungle_wonder", "spice_market", "houseboat_life"],
+      "locations": [
+        {
+          "name": "Alleppey Backwaters",
+          "slug": "alleppey_backwaters",
+          "description": "famous network of canals, lagoons and lakes, houseboat tourism",
+          "best_time": "early morning or golden hour",
+          "visual_elements": ["still green-brown water", "houseboats with thatched roofs", "coconut palms", "lotus flowers", "egrets"]
+        },
+        {
+          "name": "Munnar Tea Gardens",
+          "slug": "munnar_tea",
+          "description": "rolling hills covered in bright green tea plantations",
+          "best_time": "early morning (mist)",
+          "visual_elements": ["terraced green tea bushes", "misty mountain ridgeline", "tea pickers", "colonial bungalows"]
+        },
+        {
+          "name": "Kathakali Performance Venue",
+          "slug": "kathakali",
+          "description": "traditional Kerala classical dance-drama performance",
+          "best_time": "evening performance",
+          "visual_elements": ["elaborate green and red face painting", "massive costumes", "dramatic eye movements", "lamplight stage"]
+        }
+      ],
+      "traditional_outfits": [
+        {
+          "name": "Kerala Kasavu Saree",
+          "description": "white cream cotton/silk saree with gold border, traditional Kerala style",
+          "colors": ["cream and gold", "off-white and antique gold"],
+          "prompt_detail": "Kerala kasavu saree in cream cotton with gold zari border, hair adorned with white jasmine flowers (gajra), wearing gold temple jewellery"
+        }
+      ],
+      "street_foods": ["appam with stew", "puttu and kadala curry", "banana chips", "fish curry rice", "coconut water"],
+      "festivals": ["Onam", "Thrissur Pooram", "Theyyam ritual"],
+      "hashtags": [
+        "#Kerala", "#GodssOwnCountry", "#Alleppey", "#BackwatersOfKerala",
+        "#Munnar", "#KeralaTravel", "#Houseboat", "#KeralaVibes",
+        "#IncredibleIndia", "#SouthIndia", "#TropicalIndia"
+      ],
+      "caption_phrases": [
+        "Kerala mein toh lagta hai time ruk gaya hai",
+        "In backwaters mein ek alag hi shanti hai",
+        "God's Own Country bolte hain... ab samajh aaya kyun",
+        "Yeh hara bharaa landscape dekh ke soul refresh ho jaati hai"
+      ]
+    },
+    "kolkata": {
+      "display_name": "Kolkata",
+      "state": "West Bengal",
+      "region": "East India",
+      "vibe": "intellectual, artistic, festive, colonial, street food heaven",
+      "episode_moods": ["colonial_charm", "durga_puja_fever", "street_art", "literary_soul"],
+      "locations": [
+        {
+          "name": "Howrah Bridge at Dawn",
+          "slug": "howrah_bridge",
+          "description": "iconic cantilever bridge over Hooghly River, symbol of Kolkata",
+          "best_time": "sunrise",
+          "visual_elements": ["steel grey bridge structure", "river mist", "flower market boats below (Mallick Ghat)", "early morning light"]
+        },
+        {
+          "name": "Kumartuli Potters' Quarter",
+          "slug": "kumartuli",
+          "description": "neighbourhood of clay idol makers, especially Durga Puja idols",
+          "best_time": "morning",
+          "visual_elements": ["half-finished clay idols", "straw armatures", "artisan hands sculpting", "dusty workshop floors"]
+        },
+        {
+          "name": "College Street (Boi Para)",
+          "slug": "college_street",
+          "description": "world's largest second-hand book market",
+          "best_time": "morning",
+          "visual_elements": ["stacks of books on pavements", "century-old coffee houses", "students browsing", "yellowed pages"]
+        }
+      ],
+      "traditional_outfits": [
+        {
+          "name": "Bengali Tant Saree",
+          "description": "fine handwoven cotton saree with red border, traditional Bengali",
+          "colors": ["white with red border", "cream with blue and red border"],
+          "prompt_detail": "Bengali tant cotton saree in white with red and black border, distinctive Bengali style draping, iron bangle (shakha), red bindi"
+        }
+      ],
+      "street_foods": ["kati roll", "rosogolla", "mishti doi", "jhalmuri", "phuchka (pani puri)"],
+      "festivals": ["Durga Puja", "Kali Puja", "Saraswati Puja", "Poila Baisakh"],
+      "hashtags": [
+        "#Kolkata", "#Calcutta", "#HowrahBridge", "#KolkataStreets",
+        "#DurgaPuja", "#BengaliCulture", "#KumartulArt", "#KolkataDiaries",
+        "#CityOfJoy", "#EastIndia", "#BengaliFood", "#KatiRoll"
+      ],
+      "caption_phrases": [
+        "Kolkata ki phuchwka khana life goals hai",
+        "Is sheher mein ek alag hi intellectual vibes hain",
+        "Durga Puja ka jashn toh dekhna hi chahiye",
+        "Howrah Bridge pe subah ki roshni... kya cheez hai yaar"
+      ]
+    }
+  },
+  "city_rotation": {
+    "week_1": ["varanasi", "varanasi", "varanasi", "varanasi", "varanasi", "varanasi", "varanasi"],
+    "week_2": ["jaipur", "jaipur", "jaipur", "jaipur", "jaipur", "jaipur", "jaipur"],
+    "week_3": ["mumbai", "mumbai", "mumbai", "udaipur", "udaipur", "udaipur", "udaipur"],
+    "week_4": ["delhi", "delhi", "delhi", "kerala", "kerala", "kolkata", "kolkata"]
+  }
+}

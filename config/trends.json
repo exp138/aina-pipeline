@@ -1,0 +1,201 @@
+{
+  "caption_hooks": {
+    "spiritual_wonder": [
+      "She came for {location}. She found something else entirely.",
+      "POV: You walk into one of India's most ancient cities",
+      "When the city speaks, she listens.",
+      "Some places don't just change your photos. They change you.",
+      "This view. This light. This feeling."
+    ],
+    "street_chaos": [
+      "Controlled chaos never looked this beautiful.",
+      "She expected a market. She found a whole world.",
+      "POV: Lost in {city} and not even a little sorry.",
+      "The streets of {city} have stories for everyone.",
+      "No map needed. Just follow the noise."
+    ],
+    "outfit_reveal": [
+      "When in {city}, dress like you belong.",
+      "She tried on {city}'s culture. It fit perfectly.",
+      "POV: First saree try-on in {city}",
+      "The outfit found her, not the other way around.",
+      "India's fashion hits different when you're standing in it."
+    ],
+    "food_reaction": [
+      "She had never tried {food}. Watch what happens.",
+      "They said try it. She listened. No regrets.",
+      "POV: First bite of {food} in {city}",
+      "Her reaction explains everything about Indian food.",
+      "Before and after: {food} in {city}"
+    ],
+    "dance_trend": [
+      "She learned one step. The locals approved.",
+      "POV: Attempting {dance} in {city}",
+      "They taught her. She delivered.",
+      "When the music starts, the feet follow.",
+      "She didn't plan to dance. The beat had other ideas."
+    ],
+    "craft_artisan": [
+      "Watch a 300-year-old craft live in her hands.",
+      "The artisan showed her. She was hooked.",
+      "POV: Learning {craft} from a master in {city}",
+      "This took decades to perfect. She got 5 minutes. Worth it.",
+      "Handmade. Heartmade."
+    ]
+  },
+  "hinglish_phrases": {
+    "excitement": [
+      "yaar yeh toh kamaal hai",
+      "bhai yeh toh bahut accha laga",
+      "yeh dekh ke dil khush ho gaya",
+      "main toh danga reh gayi",
+      "seedha dil mein utar gaya"
+    ],
+    "wonder": [
+      "kitna sundar hai yaar",
+      "main words mein bayan nahi kar sakti",
+      "yeh moment... kya kehna",
+      "aisi jagah pehli baar dekhi",
+      "dil ki baat hai yeh"
+    ],
+    "street_food": [
+      "zindagi mein pehli baar khaya... aur seedha heart mein jagah bana li",
+      "yeh flavour toh explain hi nahi hota",
+      "khaana kha ke toh soul refresh ho gayi",
+      "isko try karo zaroor",
+      "bhai yeh kya tha... aur iska naam kya hai"
+    ],
+    "cities": {
+      "varanasi": [
+        "Har Har Mahadev",
+        "Kashi ki galiyaan baat karti hain",
+        "Ganga maiya ki jai",
+        "Yeh toh moksh ki nagri hai",
+        "Banaras ne dil chura liya"
+      ],
+      "jaipur": [
+        "Jaipur mein dil kho gaya",
+        "Pink City toh actually pink hai",
+        "Rajasthani rang mein doob gayi",
+        "Yeh sheher toh ek painting hai",
+        "Maharaja ka ehsaas ho raha hai"
+      ],
+      "mumbai": [
+        "Mumbai ki energy hit different karti hai",
+        "Yeh city kabhi soti nahi",
+        "Apna time aayega vibes",
+        "Mumbai ne toh dil jeet liya",
+        "Tapori mode on"
+      ],
+      "kerala": [
+        "God's Own Country... ab samajha kyun",
+        "In backwaters mein shanti mili",
+        "Kerala ki haryali ne mann bhara",
+        "Coconut water aur peace... perfect combo",
+        "Yeh jagah toh recharge karti hai"
+      ],
+      "delhi": [
+        "Dilli ki dil dar wali hai",
+        "Mughal vibes aur modern energy",
+        "Chandni Chowk mein kho gaya dil",
+        "Yeh capital toh full power hai",
+        "Old Delhi, new feels"
+      ],
+      "udaipur": [
+        "Udaipur toh sapno ki duniya hai",
+        "Jheel ke kinare yeh palace... wow",
+        "Royal Rajasthan at its finest",
+        "Romance in the air... and marble everywhere",
+        "City of Lakes ne dil loot liya"
+      ],
+      "kolkata": [
+        "Kolkata ki phuchka se zyada kuch nahi",
+        "City of Joy... poori tarah sahi bola",
+        "Howrah Bridge ka magic alag hai",
+        "Is sheher ki soul hai yaar",
+        "Durga Puja ke time aana zaroor"
+      ]
+    },
+    "ai_disclosure": [
+      "Main ek AI virtual character hoon — real person nahi, but India ki mohabbat real hai! ✨",
+      "Virtual traveler, real emotions 🤖❤️",
+      "AI hoon, lekin yeh feels toh asal hain",
+      "Not real, but these places are — go visit! 🙏"
+    ]
+  },
+  "hashtag_packs": {
+    "broad_india": [
+      "#IncredibleIndia", "#IndiaTravel", "#IndianCulture", "#Wanderlust",
+      "#TravelIndia", "#IndiaBeautiful", "#ExploreIndia", "#IndiaGram",
+      "#NamasteTraveler", "#IndianTraditional"
+    ],
+    "ai_content": [
+      "#AIInfluencer", "#VirtualTraveler", "#AIContent", "#AIArt",
+      "#AIGenerated", "#VirtualInfluencer", "#ArtificialIntelligence",
+      "#AITravel", "#DigitalNomad", "#AICharacter"
+    ],
+    "reels_viral": [
+      "#Reels", "#InstagramReels", "#ReelItFeelIt", "#ReelKaro",
+      "#ViralReels", "#trending", "#ExplorePage", "#InstaViral",
+      "#FYP", "#ForYouPage"
+    ],
+    "fashion_ethnic": [
+      "#EthnicWear", "#IndianFashion", "#TraditionalWear", "#Saree",
+      "#SareeLove", "#Lehenga", "#DesiGirl", "#IndianDress",
+      "#EthnicFashion", "#Kurta"
+    ],
+    "culture": [
+      "#IndianFestival", "#IndianFood", "#Namaste", "#DesiVibes",
+      "#IndianHeritage", "#CulturalIndia", "#IndianTradition",
+      "#DesiCulture", "#BharatMatrimony", "#MyIndia"
+    ]
+  },
+  "audio_styles": {
+    "spiritual_wonder": {
+      "description": "devotional lo-fi, soft sitar or flute over ambient sounds",
+      "mood": "reverent, soft, meditative",
+      "bpm_range": "60-80",
+      "example_search_terms": ["devotional lo-fi", "Ganga aarti ambient", "sitar meditation"]
+    },
+    "street_chaos": {
+      "description": "upbeat Bollywood or desi hip-hop with energy",
+      "mood": "chaotic, energetic, fun",
+      "bpm_range": "110-130",
+      "example_search_terms": ["Mumbai street beat", "desi hip hop", "Bollywood upbeat"]
+    },
+    "outfit_reveal": {
+      "description": "trending fashion reveal audio, dramatic or fun",
+      "mood": "confident, stylish, fun",
+      "bpm_range": "90-110",
+      "example_search_terms": ["fashion reveal sound", "ootd trending audio", "transition sound effect"]
+    },
+    "dance_trend": {
+      "description": "currently trending Indian dance audio on Instagram",
+      "mood": "celebratory, high energy",
+      "bpm_range": "100-130",
+      "example_search_terms": ["trending Bollywood dance", "garba remix", "Rajasthani folk fusion"]
+    },
+    "craft_artisan": [
+      "slow folk acoustic",
+      "artisan ambient sounds",
+      "warm lo-fi with Indian instruments"
+    ],
+    "food_reaction": {
+      "description": "fun, surprised, comedic trending sound",
+      "mood": "surprised, delighted, comedic",
+      "bpm_range": "90-120",
+      "example_search_terms": ["food reaction sound", "surprised gasp trend", "mukbang audio"]
+    },
+    "lake_chill": {
+      "description": "peaceful ambient with soft melody",
+      "mood": "serene, romantic, peaceful",
+      "bpm_range": "60-75",
+      "example_search_terms": ["peaceful lake ambient", "Kerala lo-fi", "tropical ambient melody"]
+    }
+  },
+  "posting_schedule": {
+    "optimal_times_ist": ["07:00", "12:30", "19:30", "21:00"],
+    "best_days": ["Tuesday", "Wednesday", "Thursday", "Friday"],
+    "recommended_daily_time": "19:30"
+  }
+}

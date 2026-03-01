@@ -1,0 +1,40 @@
+{
+  "project": {
+    "name": "aina-pipeline",
+    "version": "1.0.0",
+    "output_dir": "output",
+    "assets_dir": "assets"
+  },
+  "generation": {
+    "images_per_reel": 4,
+    "video_duration_seconds": 10,
+    "video_aspect_ratio": "9:16",
+    "video_resolution": "1080x1920",
+    "hashtag_count": 30
+  },
+  "midjourney": {
+    "version": "7",
+    "default_ar": "9:16",
+    "character_weight": 100,
+    "quality": 1,
+    "stylize": 100
+  },
+  "kling": {
+    "duration_seconds": 10,
+    "aspect_ratio": "9:16",
+    "quality": "high"
+  },
+  "capcut": {
+    "export_resolution": "1080x1920",
+    "export_format": "mp4",
+    "export_codec": "H.264",
+    "fps": 30,
+    "watermark_text": "AI Virtual Character | @aina.india.journey",
+    "watermark_position": "bottom_left"
+  },
+  "posting": {
+    "platform": "instagram",
+    "default_time_ist": "19:30",
+    "disclosure_suffix": "\n\n🤖 Aina is an AI virtual character — not a real person.\n#AIInfluencer #VirtualTraveler #AIContent"
+  }
+}
